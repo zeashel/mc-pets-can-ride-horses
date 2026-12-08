@@ -40,7 +40,7 @@ These are not required and the mod will still function fine in vanilla minecraft
 ## Known Issues
 
 - Without Optifine/EMF installed, all acacia boats will be invisible.
-- Without Optifine/EMF installed, there will be a slight visual glitch of an invisible water patch when riding a horse.
+- Without Optifine/EMF installed, there will be a slight visual glitch of an invisible water patch when riding a horse above water.
 
 So far I have not found a vanilla workaround as vanilla doesn't allow CEMs.
 
