@@ -27,7 +27,7 @@ These are not required and the mod will still function fine in vanilla minecraft
 
 ## Installation
 
-1. Download the .zip file from this [github's releases](https://github.com/zeashel/mc-pets-can-ride-horses/releases) or the modrinth page (pending).
+1. Download the .zip file from this [github's releases](https://github.com/zeashel/mc-pets-can-ride-horses/releases) or the [modrinth page](https://modrinth.com/datapack/pets-can-ride-horses).
 2. Unzip the file.
 3. Drag and drop the datapack `pets_can_ride_horses...` folder into your local world or server's datapack folder (the name will depend on the version you installed). Example:
     - Mac: `~/Library/Application Support/minecraft/saves/My World Name/datapacks`
@@ -46,7 +46,7 @@ So far I have not found a vanilla workaround as vanilla doesn't allow CEMs.
 
 ## Reporting
 
-This mod has been thoroughly tested in singleplayer but should also work on multiplayer as well, and no issues have been found other than the ones mentioned above. If you experience any unreported problems, please report it as a [github issue here](https://github.com/zeashel/mc-pets-can-ride-horses/issues).
+This mod has been tested in singleplayer but should also work on multiplayer as well, and no issues have been found other than the ones mentioned above. If you experience any unreported problems, please report it as a [github issue here](https://github.com/zeashel/mc-pets-can-ride-horses/issues).
 
 ## License
 
