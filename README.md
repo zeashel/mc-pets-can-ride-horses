@@ -53,3 +53,6 @@ This mod has been tested in singleplayer but should also work on multiplayer as 
 [MIT License](LICENSE)
 
 Copyright (c) 2026 zeashel.
+
+I only post my mods on Modrinth and GitHub under the username zeashel. Any reuploads on other platforms or different users are not mine.
+Modrinth is open source.
